@@ -134,7 +134,20 @@ figure img {
 figure img.phone { width: 20rem; }
 figure img.dialog { width: 16rem; }
 figure img.section { width: 26rem; }
+figure img.menu { width: 11rem; }
 figure figcaption { text-align: center; }
+/* Icons cropped from real app screenshots, shown next to the text. */
+img.icon {
+  display: inline-block;
+  width: 1.75em;
+  height: 1.75em;
+  vertical-align: middle;
+  margin: 0 0.15em;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+table.icons td:first-child { width: 3rem; text-align: center; }
+table.icons img.icon { width: 2.25em; height: 2.25em; margin: 0; }
 figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.4rem; }
 .pager {
   display: flex;

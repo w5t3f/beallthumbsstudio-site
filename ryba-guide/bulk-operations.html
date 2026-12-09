@@ -42,13 +42,16 @@ assets</li><li>Choose an action</li>
 selected and check boxes appear.</li>
 <li><strong>Tap</strong> assets to select or deselect them. The top bar
 shows how many are selected.</li>
-<li>The <span class="ui">Selection</span> menu (check list icon) has:
+<li>The <span class="ui">Selection</span> menu
+<img src="img/icons/icon-selection-menu.png" alt="Selection menu icon (check list)" width="72" height="72" class="icon">
+(check list icon, top right) has:
 <ul>
 <li><span class="ui">Select All</span>: selects every asset in the
 current list (current filter and search).</li>
 <li><span class="ui">Clear Selection</span>: deselects everything. You
 stay in selection mode and can start picking again.</li>
-</ul></li>
+</ul>
+<figure><img src="img/icons/menu-selection.png" alt="The open Selection menu with Select All and Clear Selection" width="295" height="196" class="menu" loading="lazy"><figcaption>The Selection menu.</figcaption></figure></li>
 <li><strong>Leave</strong> selection mode with the
 <span class="ui">&times;</span> button or the Back button.</li>
 </ul>
@@ -56,15 +59,24 @@ stay in selection mode and can start picking again.</li>
 filter, assets that are no longer shown are deselected.</p>
 
 <h2 id="actions">Actions</h2>
-<table>
-<tr><th>Action</th><th>Available when</th></tr>
-<tr><td><span class="ui">Edit Selected</span> (pencil)</td><td>Any
+<table class="icons">
+<tr><th>Icon</th><th>Action</th><th>Available when</th></tr>
+<tr><td><img src="img/icons/icon-edit-selected.png" alt="Edit Selected icon (pencil)" width="72" height="72" class="icon"></td>
+<td><span class="ui">Edit Selected</span> (pencil)</td><td>Any
 selection.</td></tr>
-<tr><td><span class="ui">Archive</span></td><td>All selected assets are
-active.</td></tr>
-<tr><td><span class="ui">Restore</span></td><td>All selected assets are
-archived.</td></tr>
+<tr><td><img src="img/icons/icon-archive.png" alt="Archive icon (box with a down arrow)" width="72" height="72" class="icon"></td>
+<td><span class="ui">Archive</span> (box with a down arrow)</td><td>All
+selected assets are active.</td></tr>
+<tr><td><img src="img/icons/icon-restore.png" alt="Restore icon (box with an up arrow)" width="72" height="72" class="icon"></td>
+<td><span class="ui">Restore</span> (box with an up arrow)</td><td>All
+selected assets are archived.</td></tr>
 </table>
+<p>Archive and Restore use the same place in the top bar, next to the
+pencil: it shows
+<img src="img/icons/icon-archive.png" alt="Archive icon" width="72" height="72" class="icon">
+when all selected assets are active and
+<img src="img/icons/icon-restore.png" alt="Restore icon" width="72" height="72" class="icon">
+when all are archived.</p>
 <p>Selected both active and archived assets? Only Edit Selected is
 offered. Use the <span class="ui">Active</span> or
 <span class="ui">Archived</span> filter first to archive or restore.</p>
