@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backup & Restore &middot; RYBA User Guide</title>
+<meta name="description" content="RYBA User Guide: Keep your data safe and move it to a new phone.">
+<meta name="author" content="Be All Thumbs Studio">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="app"><a href="index.html">RYBA User Guide</a></p>
+    <h1>7. Backup & Restore</h1>
+  </header>
+  <nav class="sections" aria-label="User Guide sections">
+    <ol>
+      <li><a href="getting-started.html">Getting Started</a></li>
+      <li><a href="browse-assets.html">Browse Assets</a></li>
+      <li><a href="bulk-operations.html">Bulk Operations</a></li>
+      <li><a href="csv-export.html">CSV Export</a></li>
+      <li><a href="csv-import.html">CSV Import</a></li>
+      <li><a href="notifications.html">Notifications</a></li>
+      <li><a href="backup-restore.html" aria-current="page">Backup & Restore</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ol>
+  </nav>
+
+<p>Your RYBA data lives only on your phone. A backup file keeps it safe
+and lets you move it to another phone.</p>
+
+<h2 id="create">Create Backup</h2>
+<ol>
+<li>Open <span class="ui">Settings &gt; Data Management</span>.</li>
+<li>Tap <span class="ui">Create Backup</span>.</li>
+<li>Android's save dialog opens. Save the file somewhere safe: a folder,
+Google Drive, or a computer. The file is called
+<code>RYBA_Backup_YYYY-MM-DD.zip</code>.</li>
+</ol>
+<p>The ZIP file contains exactly two files:</p>
+<table>
+<tr><th>File</th><th>Content</th></tr>
+<tr><td><code>ryba.db</code></td><td>All assets, profiles and maintenance
+history</td></tr>
+<tr><td><code>settings.json</code></td><td>Theme, language, notification
+setting and reminder time</td></tr>
+</table>
+<p>The file is not encrypted. Keep it somewhere only you can reach.</p>
+
+<h2 id="restore">Restore Backup</h2>
+<ol>
+<li>Open <span class="ui">Settings &gt; Data Management</span> and tap
+<span class="ui">Restore Backup</span>.</li>
+<li>Pick a RYBA backup ZIP file.</li>
+<li>Confirm. <strong>Restoring replaces all current data</strong>; it does
+not merge.</li>
+</ol>
+<p>RYBA checks the file first. If it is not a RYBA backup or a file is
+missing, nothing changes. Backups from older RYBA versions can be
+restored; backups from a newer version need the newer app.</p>
+<figure><div class="shot-placeholder">Screenshot coming soon: Settings, Data Management section</div></figure>
+
+<h2 id="auto-backup">Android Auto Backup and RYBA Backup</h2>
+<table>
+<tr><th></th><th>Android Auto Backup</th><th>RYBA Backup ZIP</th></tr>
+<tr><td>Who makes it</td><td>Android, automatically, if backup is on in
+your phone's settings</td><td>You, with Create Backup</td></tr>
+<tr><td>Where it goes</td><td>Your Google account</td><td>Wherever you
+save the file</td></tr>
+<tr><td>Restored</td><td>Automatically, when RYBA is installed again on a
+phone signed in to the same Google account</td><td>When you choose
+Restore Backup</td></tr>
+<tr><td>Control</td><td>Managed by Android and Google</td><td>Fully yours:
+copy it, keep several, move it anywhere</td></tr>
+</table>
+<p>Auto Backup is why your assets can reappear after you uninstall and
+reinstall RYBA. It is useful, but you cannot choose when it runs or which
+copy is restored. Before changing phones or making big changes (such as a
+large import), create a RYBA Backup ZIP.</p>
+
+  <div class="pager"><a class="prev" href="notifications.html">&larr; Notifications</a><a class="next" href="faq.html">FAQ &rarr;</a></div>
+
+  <footer>
+    &copy; 2026 Be All Thumbs Studio &middot; RYBA User Guide &middot;
+    <a href="https://beallthumbsstudio.com/">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>

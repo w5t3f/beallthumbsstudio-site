@@ -1,0 +1,155 @@
+/* RYBA User Guide: same look as the privacy policy page
+   (docs/privacy/privacy.html), light and dark mode. */
+:root {
+  --bg: #f7f9f4;
+  --surface: #ffffff;
+  --text: #1d211c;
+  --muted: #5a6257;
+  --accent: #3a6b3c;
+  --border: #dde3d8;
+  --summary-bg: #eaf1e6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121511;
+    --surface: #1a1e19;
+    --text: #e3e7df;
+    --muted: #a3ab9f;
+    --accent: #8fc58f;
+    --border: #2e352c;
+    --summary-bg: #1f2a1e;
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+header { margin-bottom: 1.5rem; }
+.app {
+  margin: 0 0 0.25rem;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+.app a { color: inherit; text-decoration: none; }
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  line-height: 1.2;
+}
+.meta { margin: 0; color: var(--muted); font-size: 0.95rem; }
+h2 {
+  margin: 2.25rem 0 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+h3 { margin: 1.5rem 0 0.5rem; font-size: 1.05rem; }
+p, ul, ol, table, pre { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.25rem; }
+li { margin-bottom: 0.35rem; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+code, pre {
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  font-size: 0.9em;
+  background: var(--summary-bg);
+  border-radius: 4px;
+}
+code { padding: 0.1em 0.35em; overflow-wrap: anywhere; }
+pre { padding: 0.75rem 1rem; overflow-x: auto; line-height: 1.45; }
+pre code { padding: 0; background: none; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+th { color: var(--muted); font-weight: 600; }
+.ui { font-weight: 600; }
+.note {
+  background: var(--summary-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.9rem 1.1rem 0.1rem;
+}
+.flow {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+.flow li {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.2rem 0.8rem;
+}
+.flow li + li::before { content: "\2192\00a0"; color: var(--muted); }
+nav.sections {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+nav.sections ol { margin: 0; padding-left: 1.4rem; columns: 2 12rem; }
+nav.sections li { margin-bottom: 0.2rem; }
+nav.sections a[aria-current="page"] {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+.contents li { margin-bottom: 0.75rem; }
+.contents span { display: block; color: var(--muted); font-size: 0.95rem; }
+figure { margin: 0 0 1.25rem; }
+figure img { max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; }
+.shot-placeholder {
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.4rem; }
+.pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+.pager a { text-decoration: none; }
+.pager .next { margin-left: auto; text-align: right; }
+footer {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+@media print {
+  body { background: #fff; color: #000; }
+  nav.sections, .pager { display: none; }
+  a { color: #000; }
+}

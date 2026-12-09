@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse Assets &middot; RYBA User Guide</title>
+<meta name="description" content="RYBA User Guide: Search, filters and how Needs Attention works.">
+<meta name="author" content="Be All Thumbs Studio">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="app"><a href="index.html">RYBA User Guide</a></p>
+    <h1>2. Browse Assets</h1>
+  </header>
+  <nav class="sections" aria-label="User Guide sections">
+    <ol>
+      <li><a href="getting-started.html">Getting Started</a></li>
+      <li><a href="browse-assets.html" aria-current="page">Browse Assets</a></li>
+      <li><a href="bulk-operations.html">Bulk Operations</a></li>
+      <li><a href="csv-export.html">CSV Export</a></li>
+      <li><a href="csv-import.html">CSV Import</a></li>
+      <li><a href="notifications.html">Notifications</a></li>
+      <li><a href="backup-restore.html">Backup & Restore</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ol>
+  </nav>
+
+<p>Open <span class="ui">Browse Assets</span> from the Dashboard. Here you
+can find any asset, active or archived, and work with many assets at
+once.</p>
+<figure><div class="shot-placeholder">Screenshot coming soon: Browse Assets with the search field and filters</div></figure>
+
+<h2 id="search">Search</h2>
+<p>Type in <span class="ui">Search assets</span>. The list updates as you
+type and shows assets whose <strong>name or code</strong> contains the
+text. Capital letters do not matter: <code>aa</code> finds
+<code>AA-001</code> and <code>Eneloop AA</code>.</p>
+
+<h2 id="filters">Filters</h2>
+<table>
+<tr><th>Filter</th><th>Shows</th></tr>
+<tr><td><span class="ui">All</span></td><td>Every asset, active and
+archived.</td></tr>
+<tr><td><span class="ui">Needs Attention</span></td><td>Active assets
+that need charging or checking (see below).</td></tr>
+<tr><td><span class="ui">Active</span></td><td>Assets that are not
+archived.</td></tr>
+<tr><td><span class="ui">Archived</span></td><td>Archived assets
+only.</td></tr>
+</table>
+<p>Search and filter work together. For example, search
+<code>AA</code> with <span class="ui">Needs Attention</span> shows only
+the AA batteries that need something done.</p>
+
+<h2 id="needs-attention">How Needs Attention works</h2>
+<p>An asset needs attention when it is <strong>active</strong> and at
+least one of these is true:</p>
+<ul>
+<li>its charge is DUE or OVERDUE (or it was never charged),</li>
+<li>its check is DUE or OVERDUE,</li>
+<li>it was never checked.</li>
+</ul>
+<p>These are the same assets that the Dashboard counts in Due Charge, Due
+Check and Overdue, and the same number the daily
+<a href="notifications.html">notification</a> reports. Archived assets
+never need attention.</p>
+<p>Record a charge or check in Asset Details and the asset leaves the list
+when you come back.</p>
+
+<h2 id="more">More in Browse Assets</h2>
+<ul>
+<li>Tap an asset to open its details.</li>
+<li>Long-press an asset to select several:
+<a href="bulk-operations.html">Bulk Operations</a>.</li>
+<li>The download icon saves the list you see:
+<a href="csv-export.html">CSV Export</a>.</li>
+</ul>
+
+  <div class="pager"><a class="prev" href="getting-started.html">&larr; Getting Started</a><a class="next" href="bulk-operations.html">Bulk Operations &rarr;</a></div>
+
+  <footer>
+    &copy; 2026 Be All Thumbs Studio &middot; RYBA User Guide &middot;
+    <a href="https://beallthumbsstudio.com/">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>

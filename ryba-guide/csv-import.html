@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV Import &middot; RYBA User Guide</title>
+<meta name="description" content="RYBA User Guide: Add many new assets from a CSV file.">
+<meta name="author" content="Be All Thumbs Studio">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="app"><a href="index.html">RYBA User Guide</a></p>
+    <h1>5. CSV Import</h1>
+  </header>
+  <nav class="sections" aria-label="User Guide sections">
+    <ol>
+      <li><a href="getting-started.html">Getting Started</a></li>
+      <li><a href="browse-assets.html">Browse Assets</a></li>
+      <li><a href="bulk-operations.html">Bulk Operations</a></li>
+      <li><a href="csv-export.html">CSV Export</a></li>
+      <li><a href="csv-import.html" aria-current="page">CSV Import</a></li>
+      <li><a href="notifications.html">Notifications</a></li>
+      <li><a href="backup-restore.html">Backup & Restore</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ol>
+  </nav>
+
+<p>CSV Import adds many <strong>new</strong> assets from a CSV file, for
+example a list you prepared in a spreadsheet. RYBA first shows what it
+would do, and changes nothing until you confirm.</p>
+<ol class="flow">
+<li>Select file</li><li>Validation</li><li>Preview</li><li>Import Valid
+Entries</li>
+</ol>
+
+<h2 id="how">How to import</h2>
+<ol>
+<li>Open <span class="ui">Assets</span>, tap the menu (&#8942;) and choose
+<span class="ui">Import CSV</span>.</li>
+<li>Pick a <code>.csv</code> file.</li>
+<li>RYBA checks every row and shows the <span class="ui">Import
+Summary</span>: rows read, valid new assets, duplicate codes, unknown
+profiles and invalid rows. <span class="ui">Show Details</span> lists
+the affected rows.</li>
+<li>Tap <span class="ui">Import Valid Entries</span> to add the valid
+rows, or <span class="ui">Cancel</span> to stop. Cancel leaves
+everything exactly as it was.</li>
+<li><span class="ui">Import Complete</span> shows how many assets were
+imported and skipped.</li>
+</ol>
+<figure><div class="shot-placeholder">Screenshot coming soon: Import Summary with duplicate and unknown-profile rows</div></figure>
+
+<h2 id="rules">Rules</h2>
+<ul>
+<li><strong>Only new assets are added.</strong> Existing assets are never
+changed, even if the file has a different name or profile for their
+code.</li>
+<li><strong>Duplicates are skipped</strong>: a code that already exists
+in RYBA (active or archived), or a code repeated in the file (the first
+row counts).</li>
+<li><strong>Unknown profiles are reported</strong>: the
+<code>profile</code> must match the name of an existing profile. Capital
+letters do not matter, and the built-in profiles also match their
+English and Polish names. RYBA never picks a profile for you.</li>
+<li><strong>Invalid rows are skipped</strong>: missing code, name or
+profile, or the wrong number of columns. The summary gives the row
+number.</li>
+<li>All valid rows are added together. If something goes wrong, none
+are added.</li>
+<li>Imported assets are active and have no history yet.</li>
+</ul>
+
+<h2 id="format">File format</h2>
+<p>Use the <a href="csv-export.html">CSV Export</a> format. Only
+<code>code</code>, <code>name</code> and <code>profile</code> are used;
+other columns (such as <code>status</code> and <code>archived</code>) are
+ignored. Columns can be in any order. An exported file can be edited and
+imported back: only rows with new codes are added.</p>
+<h3>Example</h3>
+<pre><code>code,name,profile
+AA-101,Panasonic Eneloop,NiMH AA
+AA-102,Panasonic Eneloop,NiMH AA
+AAA-201,Spare AAA cell,NiMH AAA
+PB-002,Travel power bank,Powerbank</code></pre>
+<ul>
+<li>The file must be <strong>UTF-8</strong>. In Excel choose
+<span class="ui">Save As &gt; CSV UTF-8 (Comma delimited)</span>.</li>
+<li>Commas or semicolons both work (Excel with Polish settings saves
+with semicolons).</li>
+<li>Files in other encodings are rejected as
+<span class="ui">Invalid CSV file</span>.</li>
+</ul>
+
+  <div class="pager"><a class="prev" href="csv-export.html">&larr; CSV Export</a><a class="next" href="notifications.html">Notifications &rarr;</a></div>
+
+  <footer>
+    &copy; 2026 Be All Thumbs Studio &middot; RYBA User Guide &middot;
+    <a href="https://beallthumbsstudio.com/">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV Export &middot; RYBA User Guide</title>
+<meta name="description" content="RYBA User Guide: Save the list you see as a spreadsheet file.">
+<meta name="author" content="Be All Thumbs Studio">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="app"><a href="index.html">RYBA User Guide</a></p>
+    <h1>4. CSV Export</h1>
+  </header>
+  <nav class="sections" aria-label="User Guide sections">
+    <ol>
+      <li><a href="getting-started.html">Getting Started</a></li>
+      <li><a href="browse-assets.html">Browse Assets</a></li>
+      <li><a href="bulk-operations.html">Bulk Operations</a></li>
+      <li><a href="csv-export.html" aria-current="page">CSV Export</a></li>
+      <li><a href="csv-import.html">CSV Import</a></li>
+      <li><a href="notifications.html">Notifications</a></li>
+      <li><a href="backup-restore.html">Backup & Restore</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ol>
+  </nav>
+
+<p>CSV Export saves the assets you see in
+<span class="ui">Browse Assets</span> to a CSV file you can open in a
+spreadsheet, print or keep. Nothing in RYBA changes.</p>
+
+<h2 id="how">How to export</h2>
+<ol>
+<li>Open <span class="ui">Browse Assets</span> and set the search and
+filter so the list shows what you want.</li>
+<li>Tap the <strong>download</strong> icon at the top.</li>
+<li>RYBA asks <span class="ui">Export currently listed assets?</span> and
+shows the number of assets, the current filter and the current search.
+Tap <span class="ui">Export</span> (or <span class="ui">Cancel</span>).</li>
+<li>Android's save dialog opens. Choose a folder (or Google Drive) and
+save. The file is called <code>RYBA_Assets_YYYY-MM-DD.csv</code>.</li>
+</ol>
+<figure><div class="shot-placeholder">Screenshot coming soon: Export CSV confirmation dialog</div></figure>
+<p><strong>What you see is what you get.</strong> The file contains
+exactly the assets in the list, in the same order. Search
+<code>AA</code> with <span class="ui">Needs Attention</span> and the file
+contains only those assets.</p>
+
+<h2 id="format">File format</h2>
+<pre><code>code,name,profile,status,archived
+AA-001,Panasonic Eneloop,NiMH AA,OK,false
+LI-001,18V drill battery,Li-Ion Tool Battery,DUE,false
+AA-009,Old cell,NiMH AA,,true</code></pre>
+<table>
+<tr><th>Column</th><th>Content</th></tr>
+<tr><td><code>code</code></td><td>Asset code</td></tr>
+<tr><td><code>name</code></td><td>Asset name</td></tr>
+<tr><td><code>profile</code></td><td>Profile name, as shown in the app's
+language</td></tr>
+<tr><td><code>status</code></td><td><code>OVERDUE</code> if a charge or
+check is overdue, <code>DUE</code> if one is due (never checked
+included), otherwise <code>OK</code>. Empty for archived
+assets.</td></tr>
+<tr><td><code>archived</code></td><td><code>true</code> or
+<code>false</code></td></tr>
+</table>
+<p>The file has no history, dates or internal IDs. It is not a backup:
+use <a href="backup-restore.html">Backup &amp; Restore</a> for that.</p>
+
+<h2 id="excel">Encoding and Excel</h2>
+<p>The file is UTF-8 (with a byte order mark), so letters like
+<code>ą ę ł ż</code> are kept. Fields are separated by commas.</p>
+<ul>
+<li>If Excel shows everything in one column (common with Polish
+regional settings, which use <code>;</code>), open the file with
+<span class="ui">Data &gt; From Text/CSV</span> and choose the comma
+delimiter.</li>
+<li>To import an edited file back into RYBA, save it as
+<span class="ui">CSV UTF-8 (Comma delimited)</span>. See
+<a href="csv-import.html">CSV Import</a>.</li>
+</ul>
+
+  <div class="pager"><a class="prev" href="bulk-operations.html">&larr; Bulk Operations</a><a class="next" href="csv-import.html">CSV Import &rarr;</a></div>
+
+  <footer>
+    &copy; 2026 Be All Thumbs Studio &middot; RYBA User Guide &middot;
+    <a href="https://beallthumbsstudio.com/">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>

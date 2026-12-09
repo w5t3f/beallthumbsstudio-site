@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulk Operations &middot; RYBA User Guide</title>
+<meta name="description" content="RYBA User Guide: Select many assets and edit, archive or restore them at once.">
+<meta name="author" content="Be All Thumbs Studio">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="app"><a href="index.html">RYBA User Guide</a></p>
+    <h1>3. Bulk Operations</h1>
+  </header>
+  <nav class="sections" aria-label="User Guide sections">
+    <ol>
+      <li><a href="getting-started.html">Getting Started</a></li>
+      <li><a href="browse-assets.html">Browse Assets</a></li>
+      <li><a href="bulk-operations.html" aria-current="page">Bulk Operations</a></li>
+      <li><a href="csv-export.html">CSV Export</a></li>
+      <li><a href="csv-import.html">CSV Import</a></li>
+      <li><a href="notifications.html">Notifications</a></li>
+      <li><a href="backup-restore.html">Backup & Restore</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ol>
+  </nav>
+
+<p>Bulk operations change many assets in one step. They live in
+<span class="ui">Browse Assets</span>, and start with a long press.</p>
+<ol class="flow">
+<li>Long-press an asset</li><li>Selection mode</li><li>Tap more
+assets</li><li>Choose an action</li>
+</ol>
+<figure><div class="shot-placeholder">Screenshot coming soon: Browse Assets in selection mode, with two assets selected</div></figure>
+
+<h2 id="selection">Selection mode</h2>
+<ul>
+<li><strong>Long-press</strong> any asset in Browse Assets. It is
+selected and check boxes appear.</li>
+<li><strong>Tap</strong> assets to select or deselect them. The top bar
+shows how many are selected.</li>
+<li>The <span class="ui">Selection</span> menu (check list icon) has:
+<ul>
+<li><span class="ui">Select All</span>: selects every asset in the
+current list (current filter and search).</li>
+<li><span class="ui">Clear Selection</span>: deselects everything. You
+stay in selection mode and can start picking again.</li>
+</ul></li>
+<li><strong>Leave</strong> selection mode with the
+<span class="ui">&times;</span> button or the Back button.</li>
+</ul>
+<p>Only assets in the list can be selected. If you change the search or
+filter, assets that are no longer shown are deselected.</p>
+
+<h2 id="actions">Actions</h2>
+<table>
+<tr><th>Action</th><th>Available when</th></tr>
+<tr><td><span class="ui">Edit Selected</span> (pencil)</td><td>Any
+selection.</td></tr>
+<tr><td><span class="ui">Archive</span></td><td>All selected assets are
+active.</td></tr>
+<tr><td><span class="ui">Restore</span></td><td>All selected assets are
+archived.</td></tr>
+</table>
+<p>Selected both active and archived assets? Only Edit Selected is
+offered. Use the <span class="ui">Active</span> or
+<span class="ui">Archived</span> filter first to archive or restore.</p>
+<p>Archive and Restore ask for confirmation. Every action changes all
+selected assets or none: if something goes wrong, nothing changes and
+your selection stays.</p>
+
+<h2 id="edit">Edit Selected</h2>
+<p>One dialog with two fields. Fill in only what you want to change:</p>
+<table>
+<tr><th>Name</th><th>Profile</th><th>Result</th></tr>
+<tr><td>filled in</td><td>No change</td><td>Only names change</td></tr>
+<tr><td>empty</td><td>a profile</td><td>Only profiles change</td></tr>
+<tr><td>filled in</td><td>a profile</td><td>Both change</td></tr>
+</table>
+<p><span class="ui">Apply</span> is available once you have filled in a
+name or chosen a profile. The new name is given to every selected
+asset. That is fine: names do not have to be unique.</p>
+<figure><div class="shot-placeholder">Screenshot coming soon: Edit Selected Assets dialog</div></figure>
+<div class="note">
+<p><strong>Codes cannot be changed in bulk.</strong> A code identifies one
+asset and must stay unique, so it can only be changed on that asset
+(Asset Details &gt; menu &gt; Edit). Bulk editing also never changes an
+asset's history, archive state or creation date.</p>
+</div>
+<p>After a profile change, the asset's status uses the new profile's
+intervals straight away. The history is kept.</p>
+
+<h2 id="not-available">Not available</h2>
+<p>There is no bulk delete. RYBA does not delete assets; archive them
+instead.</p>
+
+  <div class="pager"><a class="prev" href="browse-assets.html">&larr; Browse Assets</a><a class="next" href="csv-export.html">CSV Export &rarr;</a></div>
+
+  <footer>
+    &copy; 2026 Be All Thumbs Studio &middot; RYBA User Guide &middot;
+    <a href="https://beallthumbsstudio.com/">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
